@@ -1,0 +1,105 @@
+* *ROCK PAPER SCISSORS GAME* 
+#+BEGIN_QUOTE
+*Submitted By:* *Go, Mary kierine* & *Mance, Rizzalyn*  
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+*Contact Information:* *1136-21@itmlyceumalabang.onmicrosoft.com* & *1092-21@itmlyceumalabang.onmicrosoft.com*
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+*Date: 04/05/2024*
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+*** INTRODUCTION
+#+END_QUOTE
+
+In today's digital era, interactive games continue to captivate people of all ages. One such classic game is Rock, Paper, Scissors, known for its simplicity yet engaging nature. The game involves two players making simultaneous hand gestures representing rock, paper, or scissors, with predefined rules determining the winner of each round.
+
+The current situation revolves around the need for a simple yet entertaining game application that can be easily accessed and enjoyed by users. The goal is to develop a Rock, Paper, Scissors game using C# ASP.NET Core MVC in Visual Studio Code 2022, providing a seamless and enjoyable gaming experience.
+
+The significance of this problem lies in the universal appeal of games like Rock, Paper, Scissors. Such games not only offer entertainment but also promote interaction and engagement among users. By developing this game application, we aim to provide users with a fun and interactive gaming experience, showcase the capabilities of C# ASP.NET Core MVC in developing web-based applications, demonstrate the potential for creating engaging content using modern development tools like Visual Studio Code 2022, and enhance user satisfaction and retention through enjoyable gameplay and intuitive design.
+
+The impact of solving this problem extends to various aspects, including increased user engagement with the game leading to longer sessions and repeat visits, which contribute positively to user retention metrics, showcasing the organization's technical capabilities and expertise in web application development by developing the game using C# ASP.NET Core MVC, gathering user feedback on the game's performance, usability, and features to guide future enhancements and updates, and offering a well-designed and entertaining game application that reflects positively on the organization's brand image, portraying it as innovative and user-centric, which can have a lasting impact on brand perception and customer loyalty.
+
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+*** Current Process Analysis
+#+END_QUOTE
+
+To analyze the current process effectively, it's essential to understand the steps involved in Rock, Paper, Scissors game development. Here's a detailed description of the current process:
+
+******  Requirements Gathering: This phase involves gathering requirements for the game, including its functionality, user interface design, and technical specifications.
+****** Design Phase: In this phase, the game's architecture, database design (if applicable), user interface layout, and game logic are planned and designed.
+****** Development: The development phase includes writing code in C# using ASP.NET Core MVC framework to implement the game's functionality, such as handling user inputs, game logic (deciding winners based on player choices), and displaying results.
+****** Testing: After development, the game undergoes testing to identify and fix any bugs or issues. Testing includes unit testing, integration testing, and user acceptance testing (UAT) to ensure the game works as expected.
+****** Deployment: Once testing is complete, the game is deployed to a hosting environment, making it accessible to users.
+
+Areas for Improvement and Bottlenecks:
+
+****** Requirements Clarity: Ensuring clear and detailed requirements upfront can prevent misunderstandings and scope creep during development.
+****** Development Efficiency: Optimizing code and using best practices in C# ASP.NET Core MVC development can improve development speed and code quality.
+****** Testing Strategy: Enhancing the testing strategy with automated testing frameworks and thorough test coverage can reduce bugs and improve overall game quality.
+****** User Experience (UX) Design: Focusing on UX design principles to create an intuitive and engaging user interface can enhance user satisfaction and retention.
+****** Deployment Automation: Implementing deployment automation processes can streamline the deployment phase and reduce deployment errors.
+
+#+BEGIN_QUOTE
+*** Proposed Improvement
+#+END_QUOTE
+
+Our proposed solution aims to address the identified issues in the Rock, Paper, Scissors game development process, ensuring a more efficient and high-quality outcome. Firstly, we will refine requirements gathering processes by conducting comprehensive stakeholder interviews and creating detailed requirement documents. This will provide clarity and reduce the risk of scope creep during development.
+
+Secondly, we will optimize the development phase by implementing coding standards and best practices in C# ASP.NET Core MVC. This includes using design patterns like MVC (Model-View-Controller) for better code organization and readability. These optimizations will improve code quality, maintainability, and development speed. Collaborating with UX designers will allow us to enhance the user interface design, focusing on usability, accessibility, and engaging visuals. User testing sessions will be conducted to gather feedback and iterate on design improvements, ensuring a user-friendly and appealing gaming experience.
+
+#+BEGIN_QUOTE
+*** Benefits & Impact
+#+END_QUOTE
+
+Implementing these improvements will result in several key benefits:
+
+****** Increased Development Efficiency: Reduced development time and costs.
+****** Enhanced Game Quality: Improved code quality and testing automation leading to higher user satisfaction and retention rates.
+****** Cost Savings: Efficiency improvements and reduced post-release bug fixes.
+****** Improved User Experience: Enhanced user experience and engaging gameplay attract more users.
+****** Positive Brand Perception: Offering a well-designed and entertaining game application reflecting positively on the organization's brand image.
+
+These improvements align with the organization's goals of delivering high-quality, user-centric products while optimizing development processes for maximum efficiency and effectiveness.
+
+#+BEGIN_QUOTE
+*** Project Plan & Timeline
+#+END_QUOTE
+
+The project will be executed in phases with clear milestones and deadlines:
+
+1. Requirements Refinement (2 weeks): Conduct stakeholder interviews and refine requirements.
+2. Development Optimization (2 weeks): Implement coding standards and design patterns.
+3. Testing Automation (2 weeks): Introduce automated testing frameworks and write test cases.
+4. UX Design Enhancement (2 weeks): Collaborate with UX designers and conduct user testing.
+5. Integration & Deployment (1 week): Integrate components, conduct system testing, and prepare for deployment.
+
+#+BEGIN_QUOTE
+*** Resources Needed
+#+END_QUOTE
+
+- Development team (developers, testers, UX designers)
+- Automated testing tools/licenses
+- Budget for UX design enhancements and testing frameworks
+
+#+BEGIN_QUOTE
+*** Evaluation & Risk Assessment
+#+END_QUOTE
+
+Success will be measured using metrics such as reduced development time and costs, increased user engagement and retention rates, and positive feedback from user testing sessions and post-release reviews. Potential risks include delays in requirements refinement or development, compatibility issues with automated testing frameworks, and user acceptance issues with UX design changes. Mitigation strategies include regular project status meetings, thorough testing and validation, and continuous communication with stakeholders and users.
+
+#+BEGIN_QUOTE
+*** Conclusion
+#+END_QUOTE
+
+Our proposed improvements for the Rock, Paper, Scissors game development process using C# ASP.NET Core MVC are designed to enhance efficiency, quality, and user experience. By refining requirements, optimizing development practices, introducing automated testing, and enhancing UX design, we aim to deliver a high-quality, user-centric game that aligns with organizational goals.
+
+The value proposition of this project lies in the potential impact it can have on user engagement, retention, and brand perception. The proposed improvements will lead to reduced development time and costs, improved code quality, increased user satisfaction, and ultimately, a more successful and competitive gaming application.
+
+We request approval and support for the next steps of this project, including resource allocation, timeline execution, and ongoing collaboration to ensure the successful implementation of these improvements. Thank you for considering our proposal, and we look forward to bringing this project to fruition.
+
